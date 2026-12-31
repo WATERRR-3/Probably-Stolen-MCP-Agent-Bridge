@@ -1,0 +1,18 @@
+[project]
+name = "probably-stolen-auto-player"
+version = "0.1.0"
+description = "Full autonomous AI player for Probably Stolen (深空当铺) over local HTTP bridge."
+requires-python = ">=3.10"
+dependencies = [
+    "httpx>=0.27.0",
+]
+
+[project.scripts]
+probably-stolen-auto = "auto_player.runner:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]

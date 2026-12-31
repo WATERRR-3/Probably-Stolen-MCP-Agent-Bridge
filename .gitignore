@@ -1,0 +1,33 @@
+# C# / .NET build artifacts
+ProbablyStolenMcpBridge/bin/
+ProbablyStolenMcpBridge/obj/
+*.user
+*.suo
+.vs/
+
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Local runtime state, personal playthrough notes & secrets
+auto_player/data/
+auto_player/logs/
+play_journal.md
+*.db
+*.sqlite
+*.sqlite3
+*.jsonl
+.env
+.env.*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/

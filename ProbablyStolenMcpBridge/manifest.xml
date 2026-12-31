@@ -1,0 +1,17 @@
+<Mod>
+  <ID>ProbablyStolen.McpBridge</ID>
+  <Name>Probably Stolen MCP Bridge</Name>
+  <Author>waterrr</Author>
+  <ModVersion>1.1.1</ModVersion>
+  <Description>Local HTTP bridge on 127.0.0.1:19876 for full autonomous AI / MCP control (v1.1.1).</Description>
+  <GameVersions>
+    <Version>1.0.2.2</Version>
+  </GameVersions>
+  <Prerequisites />
+  <Assemblies>
+    <Assembly>ProbablyStolenMcpBridge.dll</Assembly>
+  </Assemblies>
+  <Capabilities>
+    <Capability>network</Capability>
+  </Capabilities>
+</Mod>
